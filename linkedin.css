@@ -1,0 +1,4 @@
+[data-testid="mainFeed"],
+[data-test-id="mainFeed"] {
+  display: none !important;
+}
